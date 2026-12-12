@@ -71,12 +71,12 @@ static void MX_I2C1_Init(void);
 /* USER CODE BEGIN 0 */
 float ntc_sicaklik_hesapla(uint16_t adc_deger)
 {
-    float R_FIXED = 10000.0;   
-    float BETA    = 3950.0;   
-    float T0      = 298.15;   
-    float R0      = 10000.0;   
+    float R_FIXED = 10000.0;
+    float BETA    = 3950.0;
+    float T0      = 298.15;
+    float R0      = 10000.0;
 
-    if (adc_deger < 10) adc_deger = 10;       
+    if (adc_deger < 10) adc_deger = 10;
     if (adc_deger > 4085) adc_deger = 4085;
 
     float voltaj = (adc_deger / 4095.0f) * 3.3f;
